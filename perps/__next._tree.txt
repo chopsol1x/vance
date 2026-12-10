@@ -4,4 +4,4 @@
 :HL["/vance/_next/static/media/7e736305faefbed1-s.p.23e2nhuql3gqp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"perps","h":96,"c":"$Q2"}]]
-0:{"b":"C0CO4CHmqJ2DYv6d7n-PF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IKFLy-SnxtMg_wNsGSCrg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
