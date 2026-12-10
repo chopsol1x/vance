@@ -5,4 +5,4 @@
 :HL["/vance/_next/static/chunks/0o2i79xf3ztj_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"1000x","h":96,"c":"$Q2"}]]
-0:{"b":"_G7Wdy76oFKudXor-ghbm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"FizYg5afeGOt0f9kei1kL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
